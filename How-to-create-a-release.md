@@ -1,7 +1,7 @@
 1. Build of the branch from which release is planned shall be clean and all tests shall be passed OK (because release itself skips tests)
 
 2. Job for staging release is: 
-https://jenkins.eclipse.org/yasson/job/yasson-release-oss
+https://ci.eclipse.org/yasson/job/yasson-release-oss
 
 it has parameters: RELEASE_VERSION, NEXT_VERSION, BRANCH, OVERWRITE and DRY_RUN
 
